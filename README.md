@@ -1,13 +1,34 @@
 # Buscador Semántico Simple (Representación Vectorial de Texto)
 
-Este proyecto consiste en el desarrollo e implementación de un motor de búsqueda semántica básico utilizando los conceptos fundamentales del **Álgebra Lineal**[cite: 1]. En lugar de limitarse a una comparación de palabras clave exactas, este sistema representa los documentos dentro de un espacio vectorial de alta dimensión para medir su similitud semántica geométrica.
+## Cómo levantar el proyecto
 
-Proyecto desarrollado para el curso *Álgebra Lineal para la Computación*.
+### 1. Supabase
+1. Crea un proyecto en [supabase.com](https://supabase.com).
+2. En **SQL Editor**, ejecuta el contenido de [`supabase_setup.sql`](supabase_setup.sql).
 
----
+### 2. Credenciales
+```bash
+cp .env.example .env
+```
+Rellena `SUPABASE_URL` y `SUPABASE_KEY` en el archivo `.env`.
 
-## 🚀 Características
-* **Representación Vectorial**: Transformación de textos en vectores numéricos dentro de un espacio vectorial textual.
-* **Matriz Documento-Término**: Construcción de la matriz dispersa basada en la frecuencia de términos mediante Python.
-* **Similitud Coseno**: Motor de comparación basado en la métrica geométrica del coseno entre vectores.
-* **Visualización de Datos**: Mapas de calor y gráficos de dispersión para analizar las relaciones entre consultas y documentos.
+### 3. Dependencias
+```bash
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### 4. Ejecutar (dos terminales, desde la raíz del proyecto)
+
+**Backend:**
+```bash
+uvicorn app.backend.main:app --reload
+```
+
+**Frontend:**
+```bash
+streamlit run app/frontend/streamlit_app.py
+```
+
+La interfaz se abre en `http://localhost:8501`.

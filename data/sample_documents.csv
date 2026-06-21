@@ -1,0 +1,26 @@
+content,category
+"El álgebra lineal estudia los espacios vectoriales y las transformaciones lineales entre ellos.",matematicas
+"Una matriz es un arreglo rectangular de números organizados en filas y columnas.",matematicas
+"Los valores propios y vectores propios describen direcciones que una transformación lineal solo escala.",matematicas
+"El producto punto entre dos vectores mide cuán alineados están en el espacio.",matematicas
+"La descomposición en valores singulares (SVD) factoriza una matriz en tres componentes.",matematicas
+"Python es un lenguaje de programación interpretado y de propósito general muy usado en ciencia de datos.",programacion
+"Una función en programación encapsula un bloque de código reutilizable que recibe parámetros.",programacion
+"Las listas en Python son colecciones ordenadas y mutables de elementos.",programacion
+"La recursión ocurre cuando una función se llama a sí misma para resolver subproblemas.",programacion
+"Git es un sistema de control de versiones distribuido para gestionar el código fuente.",programacion
+"Los embeddings convierten texto en vectores numéricos que capturan su significado semántico.",ia
+"Un motor de búsqueda semántico encuentra resultados por significado y no solo por palabras exactas.",ia
+"La similitud del coseno mide el ángulo entre dos vectores para comparar su parecido.",ia
+"Las redes neuronales aprenden patrones ajustando los pesos de sus conexiones.",ia
+"El aprendizaje supervisado entrena modelos usando datos etiquetados de entrada y salida.",ia
+"El gato es un mamífero doméstico conocido por su independencia y agilidad.",animales
+"Las ballenas son los animales más grandes que han existido en el planeta.",animales
+"Las abejas polinizan flores y son esenciales para muchos ecosistemas agrícolas.",animales
+"El águila tiene una vista extremadamente aguda que le permite cazar desde gran altura.",animales
+"Los delfines son cetáceos muy inteligentes que se comunican mediante sonidos.",animales
+"La paella es un plato tradicional español a base de arroz, azafrán y mariscos.",comida
+"El sushi es una preparación japonesa que combina arroz avinagrado con pescado fresco.",comida
+"Los tacos son un platillo mexicano hecho con tortilla de maíz y diversos rellenos.",comida
+"El café se obtiene tostando y moliendo los granos de la planta del cafeto.",comida
+"El chocolate se elabora a partir de las semillas fermentadas del árbol del cacao.",comida

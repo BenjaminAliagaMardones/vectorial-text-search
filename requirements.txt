@@ -1,0 +1,10 @@
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+supabase==2.9.1
+sentence-transformers==3.2.1
+pandas==2.2.3
+numpy==1.26.4
+plotly==5.24.1
+python-dotenv==1.0.1
+streamlit==1.39.0
+requests==2.32.3
